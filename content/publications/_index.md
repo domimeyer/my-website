@@ -15,7 +15,7 @@ As of my latest curriculum vitae, I have authored or co-authored:
 - **Large collaboration publications**, including work within CTA/CTAO related science
 
 
-My publications have gathered more than **1770 citations**, with an **h-index of 26** and an 10-index of 45 according to Google Scholar. Excluding submissions, **I am first author of half of all my papers**, 4/5 are in small collaborations.
+My publications have gathered more than **1793 citations**, with an **h-index of 26** and an 10-index of 45 according to Google Scholar. Excluding submissions, **I am first author of half of all my papers**, 4/5 are in small collaborations.
 
 Selected papers are explained in more detail on the [Research Highlights](/my-website/research-highlights/) page.
 

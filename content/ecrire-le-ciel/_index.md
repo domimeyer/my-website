@@ -62,7 +62,7 @@ In prep. for L'astronomie, magazine de la Societé Astronomique Française.
 
 
 **6. Le cycle de vie du milieu interstellaire**  
-In prep. for L'astronomie, magazine de la Societé Astronomique Française. 
+Submitetd to L'astronomie, magazine de la Societé Astronomique Française. 
 
 
 **Published**  

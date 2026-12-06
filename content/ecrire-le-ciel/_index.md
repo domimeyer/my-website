@@ -19,6 +19,11 @@ and the human imagination of the heavens.
 <div class="outreach-gallery-grid gallery-three-columns">
 
   <div class="outreach-gallery-card">
+    <img src="/my-website/files/highlights/LASTRONOMIE_decembre_2026.png" >
+    <p> December 2026 </p>
+  </div>
+
+  <div class="outreach-gallery-card">
     <img src="/my-website/files/highlights/Cover_astrum.png" >
     <p> November 2026 </p>
   </div>

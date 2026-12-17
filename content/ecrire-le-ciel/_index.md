@@ -46,23 +46,27 @@ and the human imagination of the heavens.
 **In preparation**  
 
 
-**9. La mort des étoiles massives et leur environnement**  
+**10. La mort des étoiles massives et leur environnement**  
 In prep. for L'astronomie, magazine de la Societé Astronomique Française. 
 
 
-**8. L’évolution du milieu circumstellaire des étoiles massives**  
+**9. L’évolution du milieu circumstellaire des étoiles massives**  
 In prep. for L'astronomie, magazine de la Societé Astronomique Française. 
 
 
-**7. Le milieu circumstellaire des étoiles massives**  
+**8. Le milieu circumstellaire des étoiles massives**  
 In prep. for L'astronomie, magazine de la Societé Astronomique Française. 
 
 
 **Submitted**  
 
 
-**6. Le cycle de vie du milieu interstellaire**  
+**7. Le cycle de vie du milieu interstellaire**  
 Submitetd to L'astronomie, magazine de la Societé Astronomique Française. 
+
+
+**6. El Deep Sky Collective: la observación colaborativa (o compartida) del cielo profundo**  
+Astrum, Astrosabadell, Agrupacion Astronomica Sabadelll, 2027. 
 
 
 **Published**  

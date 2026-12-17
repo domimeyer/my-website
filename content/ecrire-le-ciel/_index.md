@@ -62,10 +62,10 @@ In prep. for L'astronomie, magazine de la Societé Astronomique Française.
 
 
 **7. Le cycle de vie du milieu interstellaire**  
-Submitetd to L'astronomie, magazine de la Societé Astronomique Française. 
+Submitted to L'astronomie, magazine de la Societé Astronomique Française. 
 
 
-**6. El Deep Sky Collective: la observación colaborativa (o compartida) del cielo profundo**  
+**6. El Deep Sky Collective: la observación colaborativa del cielo profundo**  
 Astrum, Astrosabadell, Agrupacion Astronomica Sabadelll, 2027. 
 
 

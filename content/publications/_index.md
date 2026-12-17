@@ -8,7 +8,7 @@ draft: false
 
 As of my latest curriculum vitae, I have authored or co-authored:
 
-- **58 refereed journal papers plus 4 submissions and in-preparation manuscripts**
+- **59 refereed journal papers plus 4 submissions and in-preparation manuscripts**
 - **28 first-author refereed papers**
 - **8 Letters**
 - **2 single-author papers**
@@ -33,24 +33,26 @@ Selected papers are explained in more detail on the [Research Highlights](/my-we
 **Submitted / in revision refereed papers** 
 
 
-**62. Modelling the synchrotron radio emission from Kepler’s supernova remnant with 3D MHD numerical simulations**  
-Vargas-Rojas K. M. et al. incl. **Meyer D. M.-A.**  
-Submitted to PASA 2026
 
-**61. Prospects for detecting high-energy emission from extragalactic core-collapse supernovae with the Cherenkov Telescope Array Observatory**  
+
+
+**62. Prospects for detecting high-energy emission from extragalactic core-collapse supernovae with the Cherenkov Telescope Array Observatory**  
 CTA consortium incl. **Meyer D. M.-A.**  
 Submitted to A&A 2026
 
-**60. Population synthesis of Galactic middle-aged pulsar wind nebulae II**  
+**61. Population synthesis of Galactic middle-aged pulsar wind nebulae II**  
 Torres D., De Sarkar A., Olmi B., Bucciantini N., **Meyer D. M.-A.**  
 Submitted to A&A 2026
 
-**59. The ALMA view on the disk/outflow system in the high-mass star-forming region IRAS 18089-1732-I: Vicinity and parameters of accretion disk**  
+**60. The ALMA view on the disk/outflow system in the high-mass star-forming region IRAS 18089-1732-I: Vicinity and parameters of accretion disk**  
 Hongzhi Yu, Andrey M. Sobolev, Sergey Yu Parfenov, Dmitry A. Ladeyschikov, Svetlana V. Salii, Anton I. Vasyunin, Sergey A. Khaibrakhmanov, **Meyer D. M.-A.**, Eduard I. Vorobyov, Sheng-Yuan Liu, Yu-Nung Su, Xi Chen  
 Submitted to ApJ 2026
 
 **Accepted refereed papers**
 
+**59. Modelling the synchrotron radio emission from Kepler’s supernova remnant with 3D MHD numerical simulations**  
+Vargas-Rojas K. M. et al. incl. **Meyer D. M.-A.**  
+Accepted to PASA 2026
 
 **58. JWST reveals a highly ionized nebula powered by an ultraluminous X-ray source with a massive black hole in the metal-poor galaxy Holmberg II**  
 Fogantini F., Zeidler P., Oskinova L., Bao T., Hamann W.-R., Marchant P., **Meyer D. M.-A.**, Pauli D., Reyero Serantes S., Soria R.  

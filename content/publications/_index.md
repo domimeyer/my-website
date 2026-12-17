@@ -8,14 +8,14 @@ draft: false
 
 As of my latest curriculum vitae, I have authored or co-authored:
 
-- **59 refereed journal papers plus 4 submissions and in-preparation manuscripts**
+- **59 refereed journal papers plus 3 submissions and several in-preparation manuscripts**
 - **28 first-author refereed papers**
 - **8 Letters**
 - **2 single-author papers**
 - **Large collaboration publications**, including work within CTA/CTAO related science
 
 
-My publications have gathered more than **1793 citations**, with an **h-index of 26** and an 10-index of 45 according to Google Scholar. Excluding submissions, **I am first author of half of all my papers**, 4/5 are in small collaborations.
+My publications have gathered more than **1806 citations**, with an **h-index of 26** and an 10-index of 45 according to Google Scholar. Excluding submissions, **I am first author of half of all my papers**, 4/5 are in small collaborations.
 
 Selected papers are explained in more detail on the [Research Highlights](/my-website/research-highlights/) page.
 
@@ -31,9 +31,6 @@ Selected papers are explained in more detail on the [Research Highlights](/my-we
 
 
 **Submitted / in revision refereed papers** 
-
-
-
 
 
 **62. Prospects for detecting high-energy emission from extragalactic core-collapse supernovae with the Cherenkov Telescope Array Observatory**  

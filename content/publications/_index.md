@@ -33,19 +33,23 @@ Selected papers are explained in more detail on the [Research Highlights](/my-we
 **Submitted / in revision refereed papers** 
 
 
-**62. Prospects for detecting high-energy emission from extragalactic core-collapse supernovae with the Cherenkov Telescope Array Observatory**  
+**63. Prospects for detecting high-energy emission from extragalactic core-collapse supernovae with the Cherenkov Telescope Array Observatory**  
 CTA consortium incl. **Meyer D. M.-A.**  
 Submitted to A&A 2026
 
-**61. Population synthesis of Galactic middle-aged pulsar wind nebulae II**  
+**62. Population synthesis of Galactic middle-aged pulsar wind nebulae II**  
 Torres D., De Sarkar A., Olmi B., Bucciantini N., **Meyer D. M.-A.**  
 Submitted to A&A 2026
 
-**60. The ALMA view on the disk/outflow system in the high-mass star-forming region IRAS 18089-1732-I: Vicinity and parameters of accretion disk**  
+**61. The ALMA view on the disk/outflow system in the high-mass star-forming region IRAS 18089-1732-I: Vicinity and parameters of accretion disk**  
 Hongzhi Yu, Andrey M. Sobolev, Sergey Yu Parfenov, Dmitry A. Ladeyschikov, Svetlana V. Salii, Anton I. Vasyunin, Sergey A. Khaibrakhmanov, **Meyer D. M.-A.**, Eduard I. Vorobyov, Sheng-Yuan Liu, Yu-Nung Su, Xi Chen  
 Submitted to ApJ 2026
 
 **Accepted refereed papers**
+
+**60. A runaway massive star paving its way through its parent cloud after an explosive event**
+Komesh T., Sobolev A. M., Parfenov S. Y., Meyer D. M.-A., Garay G., Esimbek J., Assembay Z., Voronkov M., Omar A., Ladeyschikov D. A., Guzman A. E., Liu T., Berdikhan D., Abdikamalov E.
+Accepted to ApJ Letters
 
 **59. Modelling the synchrotron radio emission from Kepler’s supernova remnant with 3D MHD numerical simulations**  
 Vargas-Rojas K. M. et al. incl. **Meyer D. M.-A.**  

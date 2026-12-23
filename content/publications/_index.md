@@ -47,8 +47,8 @@ Submitted to ApJ 2026
 
 **Accepted refereed papers**
 
-**60. A runaway massive star paving its way through its parent cloud after an explosive event**  d
-dKomesh T., Sobolev A. M., Parfenov S. Y., **Meyer D. M.-A.**  , Garay G., Esimbek J., Assembay Z., Voronkov M., Omar A., Ladeyschikov D. A., Guzman A. E., Liu T., Berdikhan D., Abdikamalov E.  
+**60. A runaway massive star paving its way through its parent cloud after an explosive event**  
+Komesh T., Sobolev A. M., Parfenov S. Y., **Meyer D. M.-A.**  , Garay G., Esimbek J., Assembay Z., Voronkov M., Omar A., Ladeyschikov D. A., Guzman A. E., Liu T., Berdikhan D., Abdikamalov E.  
 Accepted to ApJ Letters
 
 **59. Modelling the synchrotron radio emission from Kepler’s supernova remnant with 3D MHD numerical simulations**  

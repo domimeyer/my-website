@@ -10,7 +10,7 @@ As of my latest curriculum vitae, I have authored or co-authored:
 
 - **60 refereed journal papers plus 3 submissions and several in-preparation manuscripts**
 - **28 first-author refereed papers**
-- **8 Letters**
+- **9 Letters**
 - **2 single-author papers**
 - **Large collaboration publications**, including work within CTA/CTAO related science
 

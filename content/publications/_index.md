@@ -57,7 +57,7 @@ Accepted to PASA 2026
 
 **58. JWST reveals a highly ionized nebula powered by an ultraluminous X-ray source with a massive black hole in the metal-poor galaxy Holmberg II**  
 Fogantini F., Zeidler P., Oskinova L., Bao T., Hamann W.-R., Marchant P., **Meyer D. M.-A.**, Pauli D., Reyero Serantes S., Soria R.  
-Accepted to ApJ 2026, eprint arXiv:2610.20948
+Accepted to ApJ Letters 2026, eprint arXiv:2610.20948
 
 **57. Population synthesis of Galactic middle-aged pulsar wind nebulae I**  
 De Sarkar A., Torres D., Olmi B., Bucciantini N., **Meyer D. M.-A.**,  
